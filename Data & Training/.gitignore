@@ -1,0 +1,14 @@
+*.pyc
+__pycache__/
+outputs/
+boards/
+boards_augmented/
+boards_no_coordinates/
+boards_with_coordinates/
+boards_brightness_augmented/
+squares_dataset/
+textures/
+Archived/
+.venv/
+icons/
+.DS_Store
