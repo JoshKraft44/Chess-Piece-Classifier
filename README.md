@@ -35,3 +35,6 @@ All scripts live in `scripts/` and use relative paths, so they should be run fro
 ## Dependencies
 
 Python 3.10+, python-chess, Pillow, CairoSVG, TensorFlow, pandas, tqdm
+
+I sourced the chess piece icons from: https://github.com/lichess-org/lila/tree/master/public/piece. 
+Board images were collected from various public sources. 
